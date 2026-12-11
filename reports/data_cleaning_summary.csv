@@ -1,0 +1,17 @@
+Metric,Value,Decision / definition
+Raw rows,541909,Before cleaning
+Raw columns,8,Before cleaning
+Exact duplicate rows removed,5268,Exact full-row duplicates
+Cleaned rows,536641,Duplicates removed; other rows retained
+Missing descriptions,1454,Filled as Unknown Product
+Missing customer IDs,135080,Filled as -1 (unknown)
+Invalid quantity values,0,Retained as null after numeric validation
+Invalid unit price values,0,Retained as null after numeric validation
+Invalid dates after parsing,0,Retained in cleaned file; excluded from KPIs
+Cancellation invoice rows,9251,Retained; excluded from completed-sales KPIs
+Non-positive quantity rows,10587,Retained; excluded from completed-sales KPIs
+Non-positive unit price rows,2512,Retained; excluded from completed-sales KPIs
+Rows eligible for completed-sales KPIs,524878,"Valid date, positive quantity/price, non-cancellation"
+Rows with unknown customer ID,135037,Sentinel value -1
+Rows with any remaining null field,0,Includes invalid parsed numeric/date values
+Duplicate rows remaining,0,Validation check
